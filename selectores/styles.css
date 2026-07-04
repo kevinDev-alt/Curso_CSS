@@ -1,0 +1,9 @@
+li { /* Seleccionar por elemento */
+    color:gray;
+}
+.faltante{ /* Seleccionar por Clase */
+    color:brown;
+}
+#ingrediente-secreto{ /* Seleccionar por id */
+    color:blueviolet;
+}

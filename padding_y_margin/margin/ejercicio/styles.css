@@ -1,0 +1,27 @@
+body{
+    background: black;
+    color: white;
+    font-family: sans-serif;
+    text-align: center;/*CENTRA EL TEXTO*/
+}
+.card{
+    background: coral;
+    width: 400px; /*ANCHO DE LA TARJETA*/
+    margin: auto;/*CENTRA LA TARJETA AUTOM.*/
+}
+h1{
+    font-size: 55px;
+    padding-top: 10px;
+    margin: 0; /*QUEDA HASTA ARRIBA*/
+}
+h2{
+    font-size: 35px;
+    font-weight: lighter;/*LETRA MAS DELGADA*/
+    letter-spacing: 3px;/*ESPACIO ENTE LETRAS*/
+}
+p{
+    background: rgba(204, 106, 89, 0.719);
+    font-size: 9;
+    text-align: justify;
+    padding: 25px;
+}

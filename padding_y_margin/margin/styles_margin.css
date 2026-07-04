@@ -1,0 +1,15 @@
+body{
+    margin: 0;
+}
+.box1{
+    background: blue;
+    height: 150px;
+    width: 150px;    
+    margin-bottom: 10px;
+}
+.box2{
+    background: rgb(113, 132, 241);
+    height: 150px;
+    width: 150px;    
+    margin-top: 40px;
+}

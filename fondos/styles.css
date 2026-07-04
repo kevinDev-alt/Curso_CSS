@@ -1,0 +1,22 @@
+body{
+    background-color: #6be;
+    margin: 10px;
+    font-family: sans-serif;
+    font-size: 20px;
+    color: #ffc;
+}
+.box{
+    width: 400px; /*ANCHO mas grande*/
+    height: 250px; /*ALTO*/
+    margin:20px;
+    background: url("https://ichef.bbci.co.uk/ace/standard/589/cpsprodpb/ce12/live/2cbbb950-69c5-11f1-83dd-d98c2c7d45fb.jpg") center /cover fixed #f37;
+}
+.filtro_opaco{
+    height: 100%;
+    width:100%;
+    background-color: #000a;
+}
+h2{
+    padding: 22%;
+    text-align: center;
+}

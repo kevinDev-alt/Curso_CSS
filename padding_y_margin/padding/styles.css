@@ -1,0 +1,18 @@
+.formulario{
+    background: coral;
+    padding: 10px 0 20px 15px;
+}
+.formulario_input{
+    padding: 25px;
+    width: 30%;
+    background: rgba(250, 225, 205, 0.712);
+    color:white;
+    margin: 10px;
+}
+.formulario_submit{
+    letter-spacing: 3.5px;
+    text-transform: uppercase;
+    background: rgba(192, 106, 106, 0.87);
+    color:aliceblue;
+    font-family: "Montserrat";
+}

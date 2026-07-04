@@ -1,0 +1,21 @@
+body{
+    background-color: #06f;
+    margin: 0; /*QUITA EL MARGEN DEL BODY*/
+}
+.box{
+    width: 400px;
+    height: 400px;
+    background: conic-gradient(transparent,#0009);
+    margin: 0;
+    border-radius: 7px;/*REDONDEA LAS ESQUINAS EN GEN.*/
+    margin: auto; /*CENTRA EN AUTOMATICO LA CAJA/BOX*/
+    margin-top: 20px; /*SOLO COLOCA MARGEN ARRIBA*/
+    border-top:6px solid #01f; /*REDONDEA ARRIBA*/
+}
+h1{
+    margin: 0; /*QUITA EL MARGEN DEL TITULO*/
+    padding: 20px;
+    text-align: center;
+    font-family: sans-serif;
+    color:#fff;
+}

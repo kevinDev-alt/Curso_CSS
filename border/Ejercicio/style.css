@@ -1,0 +1,12 @@
+body{
+    background: black;
+}
+input{
+    padding: 6px 9px;/*ESPACIO ENTRE EL CONTENIDO Y EL MARGEN DE INPUT*/
+    margin: 5px; /*ESPACIO ENTRE LOS inputs*/
+    border: none;
+    border-bottom: 1px solid rgb(24, 241, 89);/*REDONDEA SOLO ABAJO*/
+    background: transparent;/*QUITA EL FONDO DEL ELEMENTO A MODIFICAR*/
+    color: rgb(24, 241, 89);
+    border-radius: 5px; /*DA EL REDONDEO*/
+}

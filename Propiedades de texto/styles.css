@@ -1,0 +1,28 @@
+p{
+    font-family: Montserrat;
+    font-weight: 400;
+    text-align: justify;
+    text-decoration: underline;
+    line-height: 1;
+    letter-spacing: 5px
+    /*text-transform: uppercase;*/
+    /*text-shadow: .5px .5px 4px rgb(247, 102, 102);*/
+}
+h1{
+    text-align:center;
+}
+
+strong{
+    text-decoration: line-through;
+}
+.Quitar_overline{
+    text-decoration: none;
+}
+/*
+    color:darkslateblue;
+    font-family: sans-serif, 'Lucida Sans';
+    font-size: 16px;
+    font-weight: bold;
+    font-style: italic;
+
+*/
