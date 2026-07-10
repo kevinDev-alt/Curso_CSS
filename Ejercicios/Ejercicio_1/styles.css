@@ -1,0 +1,43 @@
+body{
+    background-color: #fff;
+    font-family: sans-serif;
+    color: #fff;}
+.card{
+    background-color: #285;
+    text-align: center;
+    width: 400px;
+    margin: auto;/*Centra la tarjeta*/
+    margin-top: 50px;/*Entre la card y el navegador*/
+    padding: 20px 10px;/*ARRIBAyABAJOpx COSTADOSpx*/
+    box-shadow: 0 0 45px #0009;/*Sombreado*/
+    border-radius: 7%;/*Redondeo de las esquinas*/
+    display: inline-block;/*Junta a un lado los eleme*/
+    margin: 44px;/*Margen entre cada elemento/tarjeta*/}
+.blue-card{
+    background: #6ac;
+}
+.red-card{
+    background-color: #c24;
+}
+.card-title{
+    padding-top: 10px;/*Limite de la targeta y el titulo*/
+    font-size: 40px;
+    letter-spacing: 5px;
+    margin: 0;}
+.card-subtitle{
+    font-size: 23px;
+    font-weight: 100;/*Ancho de cada letra*/
+    letter-spacing: 2px;
+    margin: 0;
+    margin-top: 6px;}
+.card-content{
+    font-size: 14px;
+    padding: 13px;/*Limite de la targeta y el titulo*/
+    padding-bottom: 0;
+    text-align: justify;
+    margin-bottom: 0;/*Quita el margen de abajo*/
+}.img-card{
+    width: 100px;
+    border-radius: 100%;
+}
+
